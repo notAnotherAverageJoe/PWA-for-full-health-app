@@ -1,11 +1,9 @@
 const API_URLS = {
-  workout: "https://specialtyservices.onrender.com/api/workouts",
-  food: "https://specialtyservices.onrender.com/api/foods",
-
+  workout: "https://specialttyservices.onrender.com/api/workouts",
+  food: "https://specialttyservices.onrender.com/api/foods",
 };
 
 document.addEventListener("DOMContentLoaded", () => {
-
   setupNav("home-nav", "home-section");
   setupNav(
     "workout-nav",
